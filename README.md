@@ -27,6 +27,6 @@ Next.js 15 · Supabase · Claude (Haiku) · SE Ranking + Serper.dev data provide
 ## Links
 
 - 🌐 **Live site:** [seocompass.co](https://seocompass.co) · **App:** [app.seocompass.co](https://app.seocompass.co)
-- 📇 **More projects:** [Portfolio](https://github.com/growtlab-eng/my-portfolio)
+- 📇 **More projects:** [Portfolio](https://github.com/growtlab-eng/Anuurag-Singh-Portfolio)
 
 > Source code is private. This repository documents the product.
